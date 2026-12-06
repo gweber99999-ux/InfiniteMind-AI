@@ -1,0 +1,6 @@
+{
+  "name": "UnlimitAI",
+  "description": "Persönlicher KI-Begleiter mit Chat, Code-Hilfe, Bildanalyse, KI-Bildgenerierung, Spracheingabe/-ausgabe und eigenen KI-Persönlichkeiten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
